@@ -1,0 +1,5 @@
+# Pune map attribution
+
+Street map and data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Map data is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Vector tiles from [OpenFreeMap](https://openfreemap.org/) using the OpenMapTiles schema. The derived graph in dist/streets.js is distributed under ODbL 1.0. Retain this attribution and the in-app credit.
+
+The local extract is centred at 18.526° N, 73.846° E, from the public zoom 13 tiles (x 5775–5777, y 3666–3667, snapshot 20261220_080001_pt). It contains 4,634 vertices and 4,156 undirected edges. The JavaScript array contains the coordinates in a 1000 × 400 view and a flat array of pairs of zero-based endpoint indices. Distance uses an approximate 7.19 metres per unit. Paths join rounded tile vertices, which may miss or merge intersections. Stops snap to the largest connected component. The map ignores direction restrictions, bridges, closures and traffic. All organizations and pin placements are fictional. Never use this demo for real directions.
